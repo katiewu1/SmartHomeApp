@@ -3,7 +3,11 @@
 ## Del 1
 
 ### Vad är skillnaden mellan device is Washer och (Washer)device?
+Med "device is Washer" så kontrollerar vi typen om det är "Washer"-typen. Variabeln device har fortfarande typen object.
+Med "(Washer)device" så gör vi en explicit cast (unsafe cast) där referensen till objektet får typen "Washer".
 
 ### Varför fungerar washer.StartWash() när device.StartWash() inte gör det?
+device.StartWash har fortfarande typen object medans washer.StartWash() så har vi sparat referensen typen "Washer" i variabeln "washer" och kan därmed använda de metoder som finns i "Washer"-klassen.
 
 ### Vilka två metoder tror du att du måste ändra om du lägger till en kaffebryggare?
+RunMorningRoutine och ReportAllEnergy.

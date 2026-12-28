@@ -55,10 +55,12 @@ static void ReportAllEnergy(List<object> devices)
         // TODO: Kontrollera typen och casta.
         // Anropa rätt metod för att skriva ut energiförbrukningen.
 
-        if (device is Washer) 
-        {
-            Washer washer = (Washer)device; 
-                                            
+        // Pattern matching: Om typkontrollen lyckas får man en variabel av typen "Washer" som refererar till samma objekt som "device".
+        // "Washer" är typen man testar mot.
+        // "washer" är namnet på en ny variabel. 
+
+        if (device is Washer washer) 
+        {                             
             washer.PrintWashEnergy();
         }
         else if (device is Refrigerator)
