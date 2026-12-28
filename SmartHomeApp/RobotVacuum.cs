@@ -11,16 +11,16 @@
 
     public void StartCleaning()
     {
-        Console.WriteLine($"RobotVacuum \"{Brand}\" has started cleaning.");
+        Console.WriteLine($"Robot vacuum \"{Brand}\" has started cleaning.");
     }
 
     public void StopCleaning()
     {
-        Console.WriteLine($"RobotVacuum \"{Brand}\" has stopped cleaning.");
+        Console.WriteLine($"Robot vacuum \"{Brand}\" has stopped cleaning.");
     }
 
     public void PrintCleaningEnergy()
     {
-        Console.WriteLine($"RobotVacuum \"{Brand}\" energy consumption (last 24h): 0.4 kWh");
+        Console.WriteLine($"Robot vacuum \"{Brand}\" energy consumption (last 24h): 0.4 kWh");
     }
 }
