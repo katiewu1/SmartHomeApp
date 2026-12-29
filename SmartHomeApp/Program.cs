@@ -47,7 +47,7 @@ static void RunMorningRoutine(List<object> devices)
             robotVacuum.TurnOn();
             robotVacuum.TurnOff();
         }
-        else if (device is  CoffeeMachine coffeeMachine)
+        else if (device is CoffeeMachine coffeeMachine)
         {
             coffeeMachine.TurnOn();
             coffeeMachine.TurnOff();

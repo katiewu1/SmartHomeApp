@@ -16,3 +16,9 @@ RunMorningRoutine och ReportAllEnergy.
 
 ### Alla fem klasser har nu TurnOn(). Varför räcker inte det? Vilken typ har device i loopen?
 "device" har typen "object" i loopen. Den känner inte till TurnOn/TurnOff metoderna.
+
+## Del 3
+
+### Vad händer om du försöker ändra IsOn direkt i Main? Testa med ett tillfälligt objekt av typen Appliance
+Får Kompileringsfel "The property or indexer 'Appliance.IsOn' cannot be used in this context because the set accessor is inaccessible".
+Det är för att property "IsOn" är nedlåst med "protected set". Det är bara "Appliance" och subklasser som kan ändra värdet. 
