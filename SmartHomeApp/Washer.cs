@@ -1,22 +1,26 @@
-﻿public class Washer
+﻿public class Washer : Appliance
 {
-    public string Brand { get; }
     public int CapacityKg { get; }
 
-    public Washer(string brand, int capacityKg)
+    public Washer(string brand, string room, int capacityKg) : base(brand, room)
     {
-        Brand = brand;
         CapacityKg = capacityKg;
     }
 
-    public void TurnOn()
+    public override string GetInfo()
     {
+        return $"{base.GetInfo()}, capacity: {CapacityKg} kg";
+    }
+
+    public override void TurnOn()
+    {
+        base.TurnOn();
         Console.WriteLine($"Washer \"{Brand}\" has started washing.");
     }
 
-    public void TurnOff()
+    public override double GetDailyEnergyUsage()
     {
-        Console.WriteLine($"Washer \"{Brand}\" has stopped washing.");
+        return 1.2;
     }
 
     public void PrintWashEnergy()

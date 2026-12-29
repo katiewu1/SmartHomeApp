@@ -1,22 +1,27 @@
-﻿public class Oven
+﻿public class Oven : Appliance
 {
-    public string Brand { get; }
     public int MaxTemperature { get; }
 
-    public Oven(string brand, int maxTemperature)
+    public Oven(string brand, string room, int maxTemperature) : base(brand, room)
     {
-        Brand = brand;
         MaxTemperature = maxTemperature;
     }
 
-    public void TurnOn()
+    public override void TurnOn()
     {
+        base.TurnOn();
         Console.WriteLine($"Oven \"{Brand}\" has started heating.");
     }
 
-    public void TurnOff()
+    public override void TurnOff()
     {
+        base.TurnOff();
         Console.WriteLine($"Oven \"{Brand}\" has stopped heating.");
+    }
+
+    public override double GetDailyEnergyUsage()
+    {
+        return 2.5;
     }
 
     public void PrintHeatingEnergy()

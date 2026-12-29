@@ -1,22 +1,27 @@
-﻿public class CoffeeMachine
-{
-    public string Brand { get; }
+﻿public class CoffeeMachine : Appliance
+{ 
     public int CupsPerBrew { get; }
 
-    public CoffeeMachine(string brand, int cupsPerBrew)
+    public CoffeeMachine(string brand, string room, int cupsPerBrew) : base(brand, room)
     {
-        Brand = brand;
         CupsPerBrew = cupsPerBrew;
     }
 
-    public void TurnOn()
+    public override void TurnOn()
     {
+        base.TurnOn();
         Console.WriteLine($"Coffee machine \"{Brand}\" has started brewing.");
     }
 
-    public void TurnOff()
+    public override void TurnOff()
     {
+        base.TurnOff();
         Console.WriteLine($"Coffee machine \"{Brand}\" has stopped brewing.");
+    }
+
+    public override double GetDailyEnergyUsage()
+    {
+        return 0.3;
     }
 
     public void PrintBrewingEnergy()

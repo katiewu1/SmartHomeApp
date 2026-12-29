@@ -1,22 +1,26 @@
-﻿public class RobotVacuum
+﻿public class RobotVacuum :Appliance
 {
-    public string Brand { get; }
     public int BatteryLevel { get; }
 
-    public RobotVacuum(string brand, int batteryLevel)
+    public RobotVacuum(string brand, string room, int batteryLevel) : base(brand, room)
     {
-        Brand = brand;
         BatteryLevel = batteryLevel;
     }
 
-    public void TurnOn()
+    public override string GetInfo()
     {
+        return $"{base.GetInfo()}, battery level: {BatteryLevel} %";
+    }
+
+    public override void TurnOn()
+    {
+        base.TurnOn();
         Console.WriteLine($"Robot vacuum \"{Brand}\" has started cleaning.");
     }
 
-    public void TurnOff()
+    public override double GetDailyEnergyUsage()
     {
-        Console.WriteLine($"Robot vacuum \"{Brand}\" has stopped cleaning.");
+        return 0.4;
     }
 
     public void PrintCleaningEnergy()

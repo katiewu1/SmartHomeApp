@@ -1,22 +1,26 @@
-﻿public class Refrigerator
+﻿public class Refrigerator : Appliance
 {
-    public string Brand { get; }
     public int Temperature { get; }
 
-    public Refrigerator(string brand, int temperature)
+    public Refrigerator(string brand, string room, int temperature) : base(brand, room)
     {
-        Brand = brand;
         Temperature = temperature;
     }
 
-    public void TurnOn()
+    public override string GetInfo()
     {
+        return $"{base.GetInfo()}, temperature: {Temperature} °C";
+    }
+
+    public override void TurnOn()
+    {
+        base.TurnOn();
         Console.WriteLine($"Refrigerator \"{Brand}\" has started cooling.");
     }
 
-    public void TurnOff()
+    public override double GetDailyEnergyUsage()
     {
-        Console.WriteLine($"Refrigerator \"{Brand}\" has stopped cooling.");
+        return 3.6;
     }
 
     public void PrintCoolingEnergy()

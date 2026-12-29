@@ -1,11 +1,12 @@
 ﻿List<object> devices = new List<object>();
 
 // TODO: Skapa en av varje apparat och lägg dem i devices.
-devices.Add(new Washer("LG", 8));
-devices.Add(new Refrigerator("Samsung", 4));
-devices.Add(new Oven("Electrolux", 250));
-devices.Add(new RobotVacuum("Xiaomi", 80));
-devices.Add(new CoffeeMachine("Moccamaster", 6));
+
+devices.Add(new Washer("LG", "Laundry room", 8));
+devices.Add(new Refrigerator("samsung","Kitchen", 4));
+devices.Add(new Oven("electrolux","Kitchen", 250));
+devices.Add(new RobotVacuum("xiaomi","Hallway", 80));
+devices.Add(new CoffeeMachine("moccamaster","Kitchen", 6));
 
 
 RunMorningRoutine(devices);

@@ -22,3 +22,14 @@ RunMorningRoutine och ReportAllEnergy.
 ### Vad händer om du försöker ändra IsOn direkt i Main? Testa med ett tillfälligt objekt av typen Appliance
 Får Kompileringsfel "The property or indexer 'Appliance.IsOn' cannot be used in this context because the set accessor is inaccessible".
 Det är för att property "IsOn" är nedlåst med "protected set". Det är bara "Appliance" och subklasser som kan ändra värdet. 
+
+## Del 4
+
+### Ta bort base.TurnOn() och kör igen. Vad säger utskriften? Vad är värdet på IsOn? Förklara skillnaden och återställ anropet.
+Värdet "IsOn" ger false när vi tog bort "base.TurnOn()" för metoden från basklassen "Appliance" körs inte. 
+Vi skriver endast ut meddelandet som finns i vår override-metod i Washer-klassen men vi sätter aldrig på apparaten.
+En override ersätter basklassens metod så om vi vill använda basklassens funktioner så måste man anropa de med "base".
+
+### Vilken metod kunde du ta bort ur en subklass och fortfarande anropa? Varifrån kommer den kod som körs då?
+Jag kunde ta bort "TurnOff()" ur en subklass och fortfarande anropa den metoden. 
+Koden som körs kommer från basklassen "Appliance". 
