@@ -11,3 +11,8 @@ device.StartWash har fortfarande typen object medans washer.StartWash() så har 
 
 ### Vilka två metoder tror du att du måste ändra om du lägger till en kaffebryggare?
 RunMorningRoutine och ReportAllEnergy.
+
+## Del 2
+
+### Alla fem klasser har nu TurnOn(). Varför räcker inte det? Vilken typ har device i loopen?
+"device" har typen "object" i loopen. Den känner inte till TurnOn/TurnOff metoderna.
