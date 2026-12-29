@@ -9,12 +9,12 @@
         BatteryLevel = batteryLevel;
     }
 
-    public void StartCleaning()
+    public void TurnOn()
     {
         Console.WriteLine($"Robot vacuum \"{Brand}\" has started cleaning.");
     }
 
-    public void StopCleaning()
+    public void TurnOff()
     {
         Console.WriteLine($"Robot vacuum \"{Brand}\" has stopped cleaning.");
     }

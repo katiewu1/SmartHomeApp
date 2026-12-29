@@ -23,34 +23,34 @@ static void RunMorningRoutine(List<object> devices)
         {
             Washer washer = (Washer)device; // (Washer)device: explicit cast (unsafe cast). Referensen till objektet får här typen Washer
                                             // Washer washer: sparar referensen i variabeln "washer", går nu att anropa washers metoder via den
-            washer.StartWash();
-            washer.StopWash();
+            washer.TurnOn();
+            washer.TurnOff();
         }
         else if (device is Refrigerator)
         {
             Refrigerator refrigerator = (Refrigerator)device;
 
-            refrigerator.StartCooling();
-            refrigerator.StopCooling();
+            refrigerator.TurnOn();
+            refrigerator.TurnOff();
         }
         else if (device is Oven)
         {
             Oven oven = (Oven)device;
 
-            oven.StartHeating();
-            oven.StartHeating();
+            oven.TurnOn();
+            oven.TurnOff();
         }
         else if (device is RobotVacuum)
         {
             RobotVacuum robotVacuum = (RobotVacuum)device;
 
-            robotVacuum.StartCleaning();
-            robotVacuum.StopCleaning();
+            robotVacuum.TurnOn();
+            robotVacuum.TurnOff();
         }
         else if (device is  CoffeeMachine coffeeMachine)
         {
-            coffeeMachine.StartBrewing();
-            coffeeMachine.StopBrewing();
+            coffeeMachine.TurnOn();
+            coffeeMachine.TurnOff();
         }
     }
 }

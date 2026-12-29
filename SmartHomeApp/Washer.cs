@@ -9,12 +9,12 @@
         CapacityKg = capacityKg;
     }
 
-    public void StartWash()
+    public void TurnOn()
     {
         Console.WriteLine($"Washer \"{Brand}\" has started washing.");
     }
 
-    public void StopWash()
+    public void TurnOff()
     {
         Console.WriteLine($"Washer \"{Brand}\" has stopped washing.");
     }

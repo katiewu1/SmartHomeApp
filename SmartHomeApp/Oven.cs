@@ -9,12 +9,12 @@
         MaxTemperature = maxTemperature;
     }
 
-    public void StartHeating()
+    public void TurnOn()
     {
         Console.WriteLine($"Oven \"{Brand}\" has started heating.");
     }
 
-    public void StopHeating()
+    public void TurnOff()
     {
         Console.WriteLine($"Oven \"{Brand}\" has stopped heating.");
     }

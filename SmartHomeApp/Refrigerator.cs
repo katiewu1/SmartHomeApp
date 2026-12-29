@@ -9,12 +9,12 @@
         Temperature = temperature;
     }
 
-    public void StartCooling()
+    public void TurnOn()
     {
         Console.WriteLine($"Refrigerator \"{Brand}\" has started cooling.");
     }
 
-    public void StopCooling()
+    public void TurnOff()
     {
         Console.WriteLine($"Refrigerator \"{Brand}\" has stopped cooling.");
     }

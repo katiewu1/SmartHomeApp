@@ -9,12 +9,12 @@
         CupsPerBrew = cupsPerBrew;
     }
 
-    public void StartBrewing()
+    public void TurnOn()
     {
         Console.WriteLine($"Coffee machine \"{Brand}\" has started brewing.");
     }
 
-    public void StopBrewing()
+    public void TurnOff()
     {
         Console.WriteLine($"Coffee machine \"{Brand}\" has stopped brewing.");
     }
