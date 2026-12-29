@@ -5,6 +5,7 @@ devices.Add(new Washer("LG", 8));
 devices.Add(new Refrigerator("Samsung", 4));
 devices.Add(new Oven("Electrolux", 250));
 devices.Add(new RobotVacuum("Xiaomi", 80));
+devices.Add(new CoffeeMachine("Moccamaster", 6));
 
 
 RunMorningRoutine(devices);
@@ -46,6 +47,11 @@ static void RunMorningRoutine(List<object> devices)
             robotVacuum.StartCleaning();
             robotVacuum.StopCleaning();
         }
+        else if (device is  CoffeeMachine coffeeMachine)
+        {
+            coffeeMachine.StartBrewing();
+            coffeeMachine.StopBrewing();
+        }
     }
 }
 static void ReportAllEnergy(List<object> devices)
@@ -80,6 +86,10 @@ static void ReportAllEnergy(List<object> devices)
             RobotVacuum robotVacuum = (RobotVacuum)device;
 
             robotVacuum.PrintCleaningEnergy();
+        }
+        else if (device is CoffeeMachine coffeeMachine)
+        {
+            coffeeMachine.PrintBrewingEnergy();
         }
     }
 }
