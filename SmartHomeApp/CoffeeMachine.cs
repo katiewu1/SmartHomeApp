@@ -23,9 +23,4 @@
     {
         return 0.3;
     }
-
-    public void PrintBrewingEnergy()
-    {
-        Console.WriteLine($"Coffee machine \"{Brand}\" energy consumption (last 24h): 0.3 kWh");
-    }
 }

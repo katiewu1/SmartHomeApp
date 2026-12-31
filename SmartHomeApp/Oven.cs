@@ -23,9 +23,4 @@
     {
         return 2.5;
     }
-
-    public void PrintHeatingEnergy()
-    {
-        Console.WriteLine($"Oven \"{Brand}\" energy consumption (last 24h): 2.5 kWh");
-    }
 }

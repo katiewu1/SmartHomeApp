@@ -22,9 +22,4 @@
     {
         return 0.4;
     }
-
-    public void PrintCleaningEnergy()
-    {
-        Console.WriteLine($"Robot vacuum \"{Brand}\" energy consumption (last 24h): 0.4 kWh");
-    }
 }

@@ -22,9 +22,4 @@
     {
         return 3.6;
     }
-
-    public void PrintCoolingEnergy()
-    {
-        Console.WriteLine($"Refrigerator \"{Brand}\" energy consumption (last 24h): 3.6 kWh");
-    }
 }

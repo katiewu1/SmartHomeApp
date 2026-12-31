@@ -22,9 +22,4 @@
     {
         return 1.2;
     }
-
-    public void PrintWashEnergy()
-    {
-        Console.WriteLine($"Washer \"{Brand}\" energy consumption (last 24h): 1.2 kWh");
-    }
 }

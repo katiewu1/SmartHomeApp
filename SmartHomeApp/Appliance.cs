@@ -1,10 +1,10 @@
-﻿public class Appliance
+﻿public abstract class Appliance // abstract: kan inte längre skapa en instans av den direkt
 {
     public string Brand { get; }
     public string Room { get; }
     public bool IsOn { get; protected set; }
 
-    public Appliance(string brand, string room)
+    protected Appliance(string brand, string room) // protected: konstruktorn är avsedd att användas vid arv
     {
         // TODO: Spara märke och rum. Apparaten ska vara avstängd.
 
@@ -34,12 +34,13 @@
         IsOn = false;
     }
 
-    public virtual double GetDailyEnergyUsage()
-    {
-        // TODO: Returnera 0 tills vidare.
+    //public virtual double GetDailyEnergyUsage()
+    //{
+    //    // TODO: Returnera 0 tills vidare.
 
-        return 0;
-    }
+    //    return 0;
+    //}
 
+    public abstract double GetDailyEnergyUsage();
 }
 
